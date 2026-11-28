@@ -12,10 +12,15 @@ The human lead runs a subcontracted project. A contractor often sits between the
 
 Project facts live in the repo: `AGENTS.md`, the status file, the decisions log, the question ledger. This skill says how to lead. Read the repo's files first on every session. Where they disagree with this skill, the repo wins.
 
-Related skills in this plugin:
+## Route
 
-- `client-question` before asking the contractor or client anything.
-- `client-message` before drafting anything they will read.
+| Situation | Do |
+|---|---|
+| About to ask the contractor or client anything | Load `client-question` |
+| Drafting anything they will read | Load `client-message` (it runs `client-question` on each question) |
+| New client input arrives | Intake and record, below |
+| A decision is needed | Decide as lead, then route it, below |
+| Code, bugs, reviews, PRs | Hand off engineering, below. The coding session uses the project's engineering skills, such as pstack |
 
 ## Decide as lead
 

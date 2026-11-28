@@ -58,7 +58,21 @@ It links each skill into `~/.agents/skills`. Pass another folder as the first ar
 
 **Harnesses without skills.** Add a line to the project's `AGENTS.md`, such as "Read `<path>/skills/project-lead/SKILL.md` before any lead work", so the agent opens the file itself.
 
-Use `/project-lead` (or the harness's equivalent) to load it explicitly where the harness doesn't pick it up on its own.
+## Use it
+
+Add one line to the project's `AGENTS.md`:
+
+```
+Lead this project with zstack (project-lead skill).
+```
+
+That line is the switch:
+
+- **Claude Code and Codex.** A session-start hook sees "zstack" in `AGENTS.md` (or `CLAUDE.md`) and tells the agent to load `project-lead`. Projects without the line get nothing.
+- **Grok Build.** The `zstack-routing` skill points the bot to `project-lead`.
+- **Everything else.** Agents read `AGENTS.md` and follow the line.
+
+`project-lead` then routes to `client-question` and `client-message` when they apply, the same way poteto-mode routes inside pstack. To load it by hand, use `/zstack:project-lead` (Claude), `$project-lead` (Codex) or `/project-lead` (Grok).
 
 ## What a project needs
 
