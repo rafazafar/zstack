@@ -8,11 +8,11 @@ description: >-
 
 # Estimate
 
-We are the subcontractor and an AI-first dev team: AI writes the code, people direct, review and check it. The prime contractor owns the end client, the architecture, the contract and project management. Count every technical cost and gotcha. Don't redesign their architecture.
+We are the subcontractor and an AI-first dev team: AI writes the code, people direct, review and check it. The prime contractor owns the end client, the architecture, the contract and project management. Count every technical cost and gotcha. Don't redesign their architecture. Follow the defaults in `zafar-mode`.
 
 We never talk to the end client. Anything that needs the client (samples, data, access, approvals, reviews, go/no-go) goes via the prime, and the doc says so: the prime obtains it from the client, not us.
 
-Company numbers (hours per 人日, S/M/L hours, buffer, doc rules) live in the company's estimate rules file, copied from `rules-template.md` next to this skill. Project facts live in the project repo. Read both first. If there is no rules file, use the template's example defaults and tell the human.
+Company numbers (hours per 人日, S/M/L hours, buffer, doc rules) live in the company's estimate rules file, copied from `rules-template.md` next to this skill. Project facts live in the project repo. Read both first. If there is no rules file, use the template's example defaults and tell the human. If the template can't be read either, say so and ask for the rules before sizing. Never invent rates.
 
 ## Route
 

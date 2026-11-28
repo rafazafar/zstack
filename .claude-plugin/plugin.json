@@ -1,6 +1,6 @@
 {
   "name": "zstack",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Skills for an AI project lead on client work: estimates, decisions, client questions, client messages and keeping the project record. Pairs with pstack, which covers the engineering.",
   "author": { "name": "rafazafar", "url": "https://github.com/rafazafar" },
   "repository": "https://github.com/rafazafar/zstack",
