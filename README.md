@@ -11,8 +11,7 @@ Each project keeps its own facts in its repo (`AGENTS.md`, status file, decision
 | `project-lead` | Running a client project as lead: verdicts, one-way vs two-way doors, intake, record keeping, handing work to coding sessions, autonomy limits |
 | `client-question` | Before asking the contractor or client anything: ledger check, timing, logging |
 | `client-message` | Drafting anything they will read: shape, wording, full ready-to-paste text |
-
-Planned: `estimate` (project estimation).
+| `estimate` | Man-day (人日) estimates for a request before a contract: inputs, risk and PoC gate, feasibility tests, sizing, questions, second opinion, prime-facing and internal docs, calibration. Company numbers go in a rules file copied from `skills/estimate/rules-template.md` |
 
 ## Install
 
@@ -72,7 +71,7 @@ That line is the switch:
 - **Grok Build.** The `zstack-routing` skill points the bot to `project-lead`.
 - **Everything else.** Agents read `AGENTS.md` and follow the line.
 
-`project-lead` then routes to `client-question` and `client-message` when they apply, the same way poteto-mode routes inside pstack. To load it by hand, use `/zstack:project-lead` (Claude), `$project-lead` (Codex) or `/project-lead` (Grok).
+`project-lead` then routes to `estimate`, `client-question` and `client-message` when they apply, the same way poteto-mode routes inside pstack. To load it by hand, use `/zstack:project-lead` (Claude), `$project-lead` (Codex) or `/project-lead` (Grok).
 
 ## What a project needs
 

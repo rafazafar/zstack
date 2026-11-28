@@ -18,6 +18,7 @@ Project facts live in the repo: `AGENTS.md`, the status file, the decisions log,
 |---|---|
 | About to ask the contractor or client anything | Load `client-question` |
 | Drafting anything they will read | Load `client-message` (it runs `client-question` on each question) |
+| A request arrives before a contract (quote stage) | Load `estimate` |
 | New client input arrives | Intake and record, below |
 | A decision is needed | Decide as lead, then route it, below |
 | Code, bugs, reviews, PRs | Hand off engineering, below. The coding session uses the project's engineering skills, such as pstack |
