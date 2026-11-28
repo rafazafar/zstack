@@ -16,7 +16,9 @@ Planned: `estimate` (project estimation).
 
 ## Install
 
-Claude Code:
+The skills are plain `SKILL.md` files in the Agent Skills format, with no harness-specific tool names, so any harness that reads skills can use them. Only the packaging differs.
+
+**Claude Code**
 
 ```bash
 claude plugin marketplace add rafazafar/zstack
@@ -26,7 +28,37 @@ claude plugin marketplace add rafazafar/zstack
 claude plugin install zstack@zstack
 ```
 
-Grok Build loads `.grok-plugin/plugin.json`, which adds the `zstack-routing` skill so the lead reads `project-lead` first.
+**Grok Build.** From a clone:
+
+```bash
+grok plugin install "$PWD" --trust
+```
+
+`.grok-plugin/plugin.json` adds a `zstack-routing` skill so the lead reads `project-lead` first.
+
+**Codex**
+
+```bash
+codex plugin marketplace add rafazafar/zstack
+```
+
+```bash
+codex plugin add zstack@zstack
+```
+
+Type `$project-lead` and pick the entry to load it.
+
+**Anything else** (Gemini CLI, skills-only Codex, other harnesses that read `~/.agents/skills`). From a clone:
+
+```bash
+./install.sh
+```
+
+It links each skill into `~/.agents/skills`. Pass another folder as the first argument for a harness that reads skills elsewhere. Rerun it after `git pull`.
+
+**Harnesses without skills.** Add a line to the project's `AGENTS.md`, such as "Read `<path>/skills/project-lead/SKILL.md` before any lead work", so the agent opens the file itself.
+
+Use `/project-lead` (or the harness's equivalent) to load it explicitly where the harness doesn't pick it up on its own.
 
 ## What a project needs
 
