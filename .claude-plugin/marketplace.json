@@ -3,6 +3,6 @@
   "owner": { "name": "rafazafar", "url": "https://github.com/rafazafar" },
   "description": "zstack: project-lead skills for client work.",
   "plugins": [
-    { "name": "zstack", "source": "./", "description": "Project-lead skills: decisions, client questions, client messages, project record.", "version": "0.2.0" }
+    { "name": "zstack", "source": "./", "description": "Project-lead skills: estimates, decisions, client questions, client messages, project record.", "version": "0.3.0" }
   ]
 }
