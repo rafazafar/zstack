@@ -1,0 +1,8 @@
+{
+  "name": "zstack",
+  "owner": { "name": "rafazafar", "url": "https://github.com/rafazafar" },
+  "description": "zstack: project-lead skills for client work.",
+  "plugins": [
+    { "name": "zstack", "source": "./", "description": "Project-lead skills: decisions, client questions, client messages, project record.", "version": "0.1.0" }
+  ]
+}
