@@ -26,6 +26,8 @@ The reader may skim it, forward it, or paste it into an AI. Make every message c
 - Plain words, short sentences. No yes-man tone, stacked thanks or over-acknowledgement.
 - No colon mid-sentence, no italics, no bold markers (chat-app asterisks included), no headers, no em dashes.
 - Don't overstate what a file or source covers.
+- Write as if the end client will read it, even when it goes to the prime, because it often gets forwarded. Describe their work by what they gain ("saves them a lot of time"), not by its weak spots ("their slowest step", "done by eye").
+- When comparing options, state each one's benefit on its own terms. Don't word another option's benefit so it belittles the one you recommend ("the real saving is in option 2").
 - Use the external wording the project's `AGENTS.md` sets (for example, how to name the product to the client).
 - Run the humanizer and unslop skills on the draft when they are available.
 
