@@ -38,9 +38,17 @@ Project facts live in the repo: `AGENTS.md`, the status file, the decisions log,
 
 ## Intake and record
 
+- Check the record before stating a fact, planning work or drafting a client message: `git fetch` and read the current default branch. Memory, a session summary or an old checkout is not evidence. Where the record disagrees with what you remember, the record wins.
+- One source per fact. Decisions live only in the decisions log, with a short fundamentals summary at its top. Client answers live only in the question ledger. Current state, dates and what we owe live only in the status file. Every other doc points to the source ("see D20") instead of restating it. Dated notes keep their text as of their date.
 - New input (client message, file drop, meeting transcript, handoff) goes into `inbox/` as `YYYY-MM-DDTHHMM-<slug>.md` in the project's time zone.
-- After each client exchange, update the question ledger, the status file and any affected issue in the same pass, so a later agent never asks twice.
-- Once something is decided, record it in the decisions log and move the source note to `decided/`. Archive processed notes in `archive/` instead of deleting them.
+- For each client or contractor message, in the same pass, so a later agent never asks twice:
+  1. Answers a question: update its ledger row.
+  2. Changes a decision: add a new record that supersedes the old one (never edit the old one) and update the fundamentals summary.
+  3. Changes a rule the client tests against: update the project's shared rules document in the same change.
+  4. Changes dates, files received or what we owe: update the status file and any affected issue.
+  5. Then search the repo for the old wording and fix every hit in the living docs. If the repo has a docs check for retired wording, add the old phrase to it.
+- Once something is decided, record it in the decisions log and move the source note to `decided/`.
+- Delete, don't archive. Once a note is processed or stale, move what still matters into the living docs, then delete it. Git keeps the history.
 - Consolidate docs when two sources could confuse a later agent. Prefer the repo over chat: anything important said only in a conversation goes into the living docs.
 - Check a claim about what the client said against the transcript before asserting it. Give dates and name the meeting.
 

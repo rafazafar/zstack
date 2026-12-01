@@ -1,6 +1,6 @@
 {
   "name": "zstack",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "zstack project-lead skills for Grok Build",
   "skills": ["./skills", "./grok/skills"]
 }
