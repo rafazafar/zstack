@@ -81,6 +81,6 @@ An estimate often starts before any repo exists, so no hook fires. Call `/zstack
 zstack expects these in the project repo. Names can differ if `AGENTS.md` says so.
 
 - `AGENTS.md` with the project context, rules and external wording
-- a status file, a decisions log, an assumptions file
+- a status file, a decisions log with a short fundamentals summary at its top, an assumptions file
 - a question ledger for everything asked of, answered by, or deduced about the client
-- signal folders: `inbox/`, `decided/`, `needs-human/`, `archive/`
+- signal folders: `inbox/`, `decided/`, `needs-human/`. Processed notes are deleted, not archived; git keeps the history
