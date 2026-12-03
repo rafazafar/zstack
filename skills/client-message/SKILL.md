@@ -7,7 +7,7 @@ description: >-
 
 # Client message
 
-The human sends every client message. Draft it, the human edits and sends it, then record what was sent (see `project-lead`). Run `client-question` on every question in it first.
+The human sends every client message. Draft it, the human edits and sends it, then record what was sent (see `project-lead`). Before writing any question into it, run `client-question` and produce its check table; only questions the table keeps go in, and deviations it marks "state" go in as statements.
 
 ## Shape
 

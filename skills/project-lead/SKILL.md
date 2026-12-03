@@ -20,6 +20,7 @@ Project facts live in the repo: `AGENTS.md`, the status file, the decisions log,
 | Drafting anything they will read | Load `client-message` (it runs `client-question` on each question) |
 | A change request needs sizing | Use `estimate`'s sizing steps, then decide and route it here |
 | New client input arrives | Intake and record, below |
+| Preparing a meeting or questions on client files | Read the files and log findings first, then run `client-question`'s check table, then draft with `client-message` |
 | A decision is needed | Decide as lead, then route it, below |
 | Code, bugs, reviews, PRs | Hand off engineering, below. The coding session uses the project's engineering skills, such as pstack |
 
