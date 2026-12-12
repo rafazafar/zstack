@@ -27,6 +27,7 @@ Both roles share these. Load them when the step comes up, whatever the role:
 
 - before asking the prime or client anything → `client-question`
 - before drafting anything they will read → `client-message`
+- explaining a technical concept to them, or to anyone new to IT → `explain-visually`
 
 Engineering work (code, bugs, reviews, PRs) goes to the project's engineering skills, such as pstack, not to zstack.
 
