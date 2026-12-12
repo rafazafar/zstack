@@ -2,80 +2,73 @@
 name: explain-visually
 description: >-
   Explain an IT or computer science concept to someone with no IT background as an
-  interactive visual page, keeping the industry's standard terms. Use for
-  /explain-visually, or when asked to visually explain, break down or teach an IT/CS
-  concept to a learner, a career changer or a non-technical client.
+  interactive, animated visual page, keeping the industry's standard terms one hover
+  away. Use for /explain-visually, or when asked to visually explain, break down or
+  teach an IT/CS concept to a learner, a career changer or a non-technical client.
 ---
 
 # Explain visually
 
-The reader is new to IT, with no prior knowledge: a career changer learning the field, or a client who isn't technical. Assume nothing, not even what a server is or what "protocol" means. But don't teach a made-up vocabulary. They will read docs, pass exams or sit in meetings with engineers, so every idea is anchored to the term the industry actually uses.
+The reader is new to IT, with no prior knowledge: a career changer learning the field, or a client who isn't technical. They learn by watching the thing happen, not by reading about it. So the page is mostly picture and motion, with very few words.
 
-The deliverable is one interactive, self-contained HTML page plus a short chat reply. If the harness can publish pages (for example as an artifact), publish it and follow its page guidance. Otherwise save the `.html` file and give its path.
+The standard terms still matter, because the reader will meet them in docs, exams and meetings. They live one hover or tap away from the plain words, never in front of them.
+
+Deliver one interactive page, in whatever way the platform normally delivers one.
 
 ## 1. Find the topic's real shape
 
-Before drawing anything, decide what kind of thing the topic is. The visual follows from that. Don't default to a mind map.
+Decide what kind of thing the topic is. The visual follows from that. Don't default to a mind map.
 
 | The topic is mostly... | Draw it as | Examples |
 |---|---|---|
 | Parts stacked on each other | Layer stack, click a layer | OSI / TCP/IP model, storage stack |
-| Things happening in order | Step-through sequence with Next / Back, actors as columns | TCP handshake, TLS, OAuth login, DNS lookup |
-| Something travelling through a system | Journey diagram, animate the item hop by hop | HTTP request to a web app, packet through a router |
+| Things happening in order | Animated sequence, actors as columns, items travelling between them | TCP handshake, TLS, OAuth login, DNS lookup |
+| Something travelling through a system | Journey: the item moves hop by hop across a map of the system | HTTP request to a web app, packet through a router |
 | Parts that talk to each other | Component diagram, click a part or a connection | Kubernetes cluster, client/server/database |
-| Something that changes state | State diagram, click a transition | Process lifecycle, TCP connection states |
-| Two or more options | Side-by-side comparison with a toggle | TCP vs UDP, SQL vs NoSQL, VM vs container |
+| Something that changes state | State diagram, the current state lights up as it moves | Process lifecycle, TCP connection states |
+| Two or more options | Side by side, both running at once so the difference shows | TCP vs UDP, SQL vs NoSQL, VM vs container |
 | A data structure | Draw the structure and let the reader operate on it | Stack, queue, hash table, tree |
 
-Big topics combine these: an overview (usually a component or layer view) where clicking a part opens the right view for that part. Pick the shape per part, not once per page.
+Big topics combine these: an overview where clicking a part opens the right view for that part.
 
-## 2. Plan the content
+## 2. Show, don't tell
 
-- **Prerequisites.** List the 2–5 ideas the reader needs first (for TCP: IP address, packet, port). Give each a one-line definition on the page. Don't send them elsewhere.
-- **Parts.** 3–7 top-level parts. More than that means the topic should be split or grouped.
-- **Accuracy.** Standard terms, field names, port numbers, layer numbers, status codes and step orders must be exactly right. If you're unsure of any, check a primary source (the RFC, the official docs, the exam body's objectives) before writing it. When you simplify, say so on the page: "Simplified: real TCP also..." Never round a fact to make it easier.
+- **Picture first.** The page opens on the diagram, with one plain sentence above it saying what the reader is about to watch. Nothing goes before the diagram: no definitions, no notes, no prerequisites, no source list.
+- **Animate.** Every process plays as motion. Items visibly travel between actors. When something changes into something else, show the change (a secret turning into a fingerprint, a code being swapped for a token). Failures are animated too: the request bounces back, the lock stays shut, the line turns red. Give the reader Play / Pause, Next / Back and Reset, and respect reduced-motion settings by showing each end state without the motion.
+- **Draw the ideas.** Actors and items get simple icons or drawings (a person, a server, a key, a ticket, a padlock), not initials or text labels in boxes. The same thing keeps the same icon and colour everywhere on the page.
+- **Prerequisites appear when needed.** If the reader needs an idea first (what a server is, what a port is), introduce it at the moment it first appears in the diagram, as a hover term or a short inline picture. Not as a section up front.
 
-## 3. Every clickable part shows
+## 3. Words
 
-1. **Term**: the standard name, acronym spelled out on first use. "Three-way handshake (SYN, SYN-ACK, ACK)", not "the greeting".
-2. **What it is**: one or two plain sentences. Any other technical word used here gets its own short definition (hover or inline).
-3. **Analogy**: one line from everyday life.
-4. **Where the analogy breaks**: one line. Required. It stops the reader from carrying the analogy into the wrong place.
-5. **Go deeper**: a ready-made prompt with a copy button, e.g. "Explain TCP congestion control visually".
+- **Plain words on screen.** Labels and captions use everyday language: "sends you to Google to sign in", not "authorization request". Every place a standard term belongs, the plain words get a dotted underline. Hover or tap shows the standard term and a one-line definition: **Authorization request**: the app asking Google for permission on your behalf. Tap must work, because phones have no hover.
+- **Word budgets.** A step caption is 20 words at most. A clicked part's panel is about 50 words at most. If something needs more, it belongs in a deeper page, not this one.
+- **Detail behind toggles, closed by default.** The real message or code ("Show the real message"), the analogy and where it breaks ("Compare it to..."), and the go-deeper prompt.
+- **Analogies.** Each analogy comes with one line on where it breaks, so the reader doesn't carry it into the wrong place. Both sit behind the toggle.
 
-## 4. Build the page
+## 4. Accuracy
 
-Interactivity is the point. The reader should be able to:
+Standard terms, field names, port numbers, layer numbers, status codes and step orders must be exactly right, including the ones hidden behind hovers and toggles. If you're unsure of any, check a primary source (the RFC, the official docs, the exam body's objectives) before writing it. When the picture simplifies, say so in a hover or toggle ("Simplified: ..."). Never change a fact to make it easier. Put sources in a short footer.
 
-- click any part or connection to open its panel
-- step through any process at their own pace (Next / Back, and a reset)
-- see the thing move when the topic is about movement (requests, packets, state changes)
-- toggle a "what breaks" view where the topic allows it: pick a failure (server down, port blocked, certificate expired) and see where the flow stops
+## 5. Below the diagram
 
-Labels in the diagram use the standard terms. The friendly explanation goes in the panel, not in place of the label.
+Keep these short and visual:
 
-Below the visual:
+- **Check yourself**: 3 "what went wrong" scenarios played on the diagram. The page shows a symptom ("you land back on the app with an error"), the reader clicks the step where it broke, then the animation replays the failure and names the term behind it.
+- **Glossary**: every standard term on the page, one line each, collapsed by default.
+- **Cheat sheet**: one compact table for exam or interview review, collapsed by default.
 
-- **Glossary**: every standard term used on the page, alphabetical, one line each.
-- **Cheat sheet**: one compact comparison table of the core parts, protocols or trade-offs, the kind someone reviews before an exam or interview.
-- **Check yourself**: 3 scenario questions about something going wrong ("Users can load the site by IP address but not by name. Which part failed?"). Each asks the reader to commit to a prediction before revealing the answer. The answer names the standard term that explains it.
+For a client, drop Check yourself and the cheat sheet. Replace them with **What this means for your project**: two or three consequences that matter to their decision, one line each.
 
-For a client, drop the cheat sheet and Check yourself. Replace them with **What this means for your project**: the two or three consequences that matter to their decision.
+## 6. Chat reply
 
-## 5. Chat reply
+Three to five plain sentences on how the parts fit together, the page, and two or three suggested next topics. Don't repeat the page.
 
-Keep it short. The page holds the content, so don't repeat it.
+## Before delivering
 
-- The **5-minute mental model**: one paragraph on how the parts fit together, using the standard terms with a plain gloss.
-- The link or file path.
-- Two or three suggested next topics, as copyable prompts.
-
-## Before publishing
-
-- Every diagram label is a real industry term, not an invented nickname.
-- Every part has all five panel items, including where the analogy breaks.
-- Every acronym is spelled out the first time it appears.
-- Facts you weren't certain of were checked against a primary source.
-- Simplifications are marked as simplifications.
-- The visual type matches the topic's shape from step 1, and every process can be stepped through.
-- It works at phone width.
+- The first thing on the page is the diagram, and it moves.
+- No standard term appears on screen without the reader hovering or tapping for it, except in the glossary and cheat sheet.
+- Captions are 20 words or fewer, panels about 50 or fewer.
+- Every process plays as animation, including at least one failure.
+- Actors and items are drawn, not boxes with initials.
+- Every fact, including those in hovers and toggles, is exact. Simplifications are marked.
+- It works at phone width, and tapping works everywhere hovering does.
