@@ -12,6 +12,7 @@ Each project keeps its own facts in its repo (`AGENTS.md`, status file, decision
 | `project-lead` | Running a client project as lead: verdicts, one-way vs two-way doors, intake, record keeping, handing work to coding sessions, autonomy limits |
 | `client-question` | Before asking the contractor or client anything: ledger check, timing, logging |
 | `client-message` | Drafting anything they will read: shape, wording, full ready-to-paste text |
+| `explain-visually` | Explaining an IT concept to someone with no IT background (a learner, a career changer, a non-technical client) as an interactive visual page that keeps the standard terms |
 | `estimate` | Man-day (人日) estimates for a request before a contract: inputs, risk and PoC gate, feasibility tests, sizing, questions, second opinion, prime-facing and internal docs, calibration. Company numbers go in a rules file copied from `skills/estimate/rules-template.md` |
 
 ## Install
