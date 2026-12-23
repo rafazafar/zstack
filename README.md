@@ -13,7 +13,7 @@ Each project keeps its own facts in its repo (`AGENTS.md`, status file, decision
 | `client-question` | Before asking the contractor or client anything: ledger check, timing, logging |
 | `client-message` | Drafting anything they will read: shape, wording, full ready-to-paste text |
 | `explain-visually` | Explaining an IT concept to someone with no IT background (a learner, a career changer, a non-technical client) as an interactive visual page that keeps the standard terms |
-| `deslop-ui` | Removing AI slop from UI (less text, fewer borders, tighter layout) when building, restyling, reviewing or cleaning up a screen. Vendored from [gwevans/skills](https://github.com/gwevans/skills) |
+| `deslop-ui` | Removing AI slop from UI (less text, fewer borders, tighter layout) when building, restyling, reviewing or cleaning up a screen |
 | `estimate` | Man-day (人日) estimates for a request before a contract: inputs, risk and PoC gate, feasibility tests, sizing, questions, second opinion, prime-facing and internal docs, calibration. Company numbers go in a rules file copied from `skills/estimate/rules-template.md` |
 
 ## Install
