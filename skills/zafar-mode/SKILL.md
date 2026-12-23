@@ -28,8 +28,9 @@ Both roles share these. Load them when the step comes up, whatever the role:
 - before asking the prime or client anything → `client-question`
 - before drafting anything they will read → `client-message`
 - explaining a technical concept to them, or to anyone new to IT → `explain-visually`
+- building, restyling, reviewing or cleaning up UI → `deslop-ui`
 
-Engineering work (code, bugs, reviews, PRs) goes to the project's engineering skills, such as pstack, not to zstack.
+Engineering work (code, bugs, reviews, PRs) goes to the project's engineering skills, such as pstack, not to zstack. When that work is UI, still load `deslop-ui` for the interface rules.
 
 ## Defaults for every role
 
